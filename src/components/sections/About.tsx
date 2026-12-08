@@ -105,9 +105,9 @@ export function About() {
               <div className="w-full">
                 <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#111]">
                   <img
-                    src="WhatsApp-Image.jpeg"
+                    src="pic.png"
                     alt="Salman Kalam"
-                    className="aspect-[16/10] h-auto w-full object-cover"
+                    className="aspect-[4/5] h-auto w-full object-cover object-top"
                   />
                 </div>
               </div>

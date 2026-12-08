@@ -1,1 +1,25 @@
-{"0": "sync_repos.py", "1": "cn", "2": "sections/index.ts", "3": "compilerOptions", "4": "Projects.tsx", "5": "package.json", "6": "capture-screenshots.js", "7": "command", "8": "devDependencies", "9": "graphify.js", "10": "enrich_repos.py", "11": "vite-env.d.ts", "12": "vite.config.ts"}
+{
+  "0": "sync_repos.py",
+  "1": "Certificates.tsx",
+  "2": "sections/index.ts",
+  "3": "compilerOptions",
+  "4": "Projects.tsx",
+  "5": "dependencies",
+  "6": "capture-screenshots.js",
+  "7": "command",
+  "8": "devDependencies",
+  "9": "graphify.js",
+  "10": "enrich_repos.py",
+  "11": "vite-env.d.ts",
+  "12": "vite.config.ts",
+  "13": "Running Custom Playwright Code",
+  "14": "Cookies",
+  "15": "Browser Automation with playwright-cli",
+  "16": "3. Heal",
+  "17": "Browser Session Management",
+  "18": "Agent Skill: Principal UI/UX Architect & Motion Choreographer (Awwwards-Tier)",
+  "19": "Tracing",
+  "20": "Salman Kalam — Portfolio",
+  "21": "AGENTS.md",
+  "22": "RESUME.md"
+}

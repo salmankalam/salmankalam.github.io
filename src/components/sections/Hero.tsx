@@ -6,9 +6,11 @@ import { GradientButton } from "../ui/gradient-button";
 import { motion } from "motion/react";
 
 const roles = [
-  "Frontend Developer",
+  "Full-Stack Developer",
+  "Applied AI Engineer",
+  "AI Automations Engineer",
+  "Cloud-Native Developer",
   "UI/UX Designer",
-  "Problem Solver",
 ];
 
 export function Hero() {

@@ -4,7 +4,7 @@ import { motion, AnimatePresence, useInView } from "motion/react";
 import { useRef, useState } from "react";
 
 const RESUME_URL = "resume/ProfessionalResume.pdf";
-const RESUME_IMAGE = "resume/resume.png";
+const RESUME_IMAGE = "resume/resume.jpg";
 
 function ResumePreview({ onClose }: { onClose: () => void }) {
   return (
@@ -115,6 +115,15 @@ export function Resume() {
             className="mx-auto h-[75vh] w-auto max-w-full object-contain transition-transform duration-500 group-hover:scale-[1.02]"
           />
         </motion.button>
+
+        <motion.p
+          initial={{ opacity: 0 }}
+          animate={inView ? { opacity: 1 } : {}}
+          transition={{ duration: 0.6, delay: 0.3, ease: [0.34, 1.56, 0.64, 1] }}
+          className="mt-6 text-center text-sm tracking-wide text-white/50"
+        >
+          Click the resume to view it.
+        </motion.p>
       </div>
 
       {preview && <ResumePreview onClose={() => setPreview(false)} />}
