@@ -39,7 +39,16 @@
       "updated_at": "2026-12-08T14:23:58Z",
       "pushed_at": "2025-07-09T14:07:20Z",
       "size": 1110,
-      "ai_enriched": false
+      "ai_enriched": false,
+      "screenshots": [
+        {
+          "file": "projects/Android-Notes-Application/hero.png",
+          "type": "hero",
+          "label": "Hero View"
+        }
+      ],
+      "page_title": "Android-Notes-Application",
+      "screenshot_error": null
     },
     {
       "name": "valua-ai-car-prediction-backend",
@@ -85,7 +94,16 @@
       "updated_at": "2026-12-08T14:01:29Z",
       "pushed_at": "2026-08-20T06:16:41Z",
       "size": 11805,
-      "ai_enriched": false
+      "ai_enriched": false,
+      "screenshots": [
+        {
+          "file": "projects/valua-ai-car-prediction-backend/hero.png",
+          "type": "hero",
+          "label": "Hero View"
+        }
+      ],
+      "page_title": "valua-ai-car-prediction-backend",
+      "screenshot_error": null
     },
     {
       "name": "valua-ai-car-prediction-frontend",
@@ -138,7 +156,21 @@
       "updated_at": "2026-12-08T13:59:15Z",
       "pushed_at": "2026-08-20T06:14:06Z",
       "size": 619,
-      "ai_enriched": false
+      "ai_enriched": false,
+      "screenshots": [
+        {
+          "file": "projects/valua-ai-car-prediction-frontend/hero.png",
+          "type": "hero",
+          "label": "Hero View"
+        },
+        {
+          "file": "projects/valua-ai-car-prediction-frontend/content.png",
+          "type": "content",
+          "label": "Content View"
+        }
+      ],
+      "page_title": "Site not found · GitHub Pages",
+      "screenshot_error": null
     },
     {
       "name": "vidSKify-remotion-video-generator",
