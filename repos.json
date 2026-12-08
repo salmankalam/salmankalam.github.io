@@ -1,6 +1,145 @@
 {
-  "last_updated": "2026-12-07T18:19:25.478741+00:00",
+  "last_updated": "2026-12-08T17:35:30.033678+00:00",
   "repos": [
+    {
+      "name": "Android-Notes-Application",
+      "full_name": "salmankalam/Android-Notes-Application",
+      "description": "Android Notes Application",
+      "short_summary": "A fully working note taking android application with search bar using local sqlite db",
+      "long_summary": "To view the java source code click: app>src>main>java/com/example/notes these are all the java files used for this app",
+      "repo_url": "https://github.com/salmankalam/Android-Notes-Application",
+      "pages_url": null,
+      "pages_enabled": false,
+      "frontend": false,
+      "isBlog": false,
+      "hostedByTheUser": false,
+      "hostedByTheUserLink": null,
+      "pinned": false,
+      "tags": {
+        "languages": [
+          "Java"
+        ],
+        "domain": [
+          "data analysis",
+          "database"
+        ],
+        "tools": [
+          "sqlite"
+        ],
+        "type": [
+          "project"
+        ]
+      },
+      "topics": [],
+      "language": "Java",
+      "languages": {
+        "Java": 22468
+      },
+      "created_at": "2025-01-17T15:23:25Z",
+      "updated_at": "2026-12-08T14:23:58Z",
+      "pushed_at": "2025-07-09T14:07:20Z",
+      "size": 1110,
+      "ai_enriched": false
+    },
+    {
+      "name": "valua-ai-car-prediction-backend",
+      "full_name": "salmankalam/valua-ai-car-prediction-backend",
+      "description": "Valua AI Car Prediction Backend",
+      "short_summary": "Car Price Prediction & Explainable AI (XAI) API",
+      "long_summary": "A FastAPI backend that predicts used-car prices and explains every prediction with a full suite of explainable AI (XAI) methods. It powers the **Car Prediction Insights** web app and exposes model explanations that are easy to visualize in the frontend.",
+      "repo_url": "https://github.com/salmankalam/valua-ai-car-prediction-backend",
+      "pages_url": null,
+      "pages_enabled": false,
+      "frontend": false,
+      "isBlog": false,
+      "hostedByTheUser": false,
+      "hostedByTheUserLink": null,
+      "pinned": true,
+      "tags": {
+        "languages": [
+          "Python"
+        ],
+        "domain": [
+          "backend",
+          "data analysis",
+          "deployment",
+          "frontend"
+        ],
+        "tools": [
+          "fastapi",
+          "numpy",
+          "pandas",
+          "scikit-learn"
+        ],
+        "type": [
+          "project",
+          "tutorial"
+        ]
+      },
+      "topics": [],
+      "language": "Python",
+      "languages": {
+        "Python": 79142
+      },
+      "created_at": "2026-05-11T03:47:44Z",
+      "updated_at": "2026-12-08T14:01:29Z",
+      "pushed_at": "2026-08-20T06:16:41Z",
+      "size": 11805,
+      "ai_enriched": false
+    },
+    {
+      "name": "valua-ai-car-prediction-frontend",
+      "full_name": "salmankalam/valua-ai-car-prediction-frontend",
+      "description": "Valua AI Car Prediction Frontend",
+      "short_summary": "Car Price Prediction Insights",
+      "long_summary": "An explainable AI web app that predicts used-car prices and **shows you why**. Enter 12 details about a car, get a predicted price, and then explore the model's reasoning through live XAI (eXplainable AI) endpoints — SHAP, LIME, permutation & model importance, partial dependence plots, XAI quality metrics, and DiCE counterfactual budget matching.",
+      "repo_url": "https://github.com/salmankalam/valua-ai-car-prediction-frontend",
+      "pages_url": "https://salmankalam.github.io/valua-ai-car-prediction-frontend/",
+      "pages_enabled": true,
+      "frontend": true,
+      "isBlog": false,
+      "hostedByTheUser": false,
+      "hostedByTheUserLink": null,
+      "pinned": true,
+      "tags": {
+        "languages": [
+          "TypeScript",
+          "CSS",
+          "HTML",
+          "JavaScript"
+        ],
+        "domain": [
+          "backend",
+          "data analysis",
+          "deployment",
+          "frontend"
+        ],
+        "tools": [
+          "fastapi",
+          "react",
+          "tailwind",
+          "typescript",
+          "vite"
+        ],
+        "type": [
+          "project",
+          "tutorial"
+        ]
+      },
+      "topics": [],
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 252051,
+        "CSS": 16738,
+        "HTML": 1163,
+        "JavaScript": 846
+      },
+      "created_at": "2026-04-20T17:06:53Z",
+      "updated_at": "2026-12-08T13:59:15Z",
+      "pushed_at": "2026-08-20T06:14:06Z",
+      "size": 619,
+      "ai_enriched": false
+    },
     {
       "name": "vidSKify-remotion-video-generator",
       "full_name": "salmankalam/vidSKify-remotion-video-generator",
@@ -1271,7 +1410,7 @@
       "pushed_at": "2026-05-18T23:53:33Z",
       "size": 616,
       "ai_enriched": true,
-      "pinned": true,
+      "pinned": false,
       "screenshots": [
         {
           "file": "projects/car-prediction-insights/hero.png",
@@ -1357,7 +1496,7 @@
         }
       ],
       "page_title": "car prediction backend",
-      "pinned": true,
+      "pinned": false,
       "screenshot_error": null,
       "isBlog": false
     },
