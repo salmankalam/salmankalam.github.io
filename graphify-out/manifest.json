@@ -10,8 +10,8 @@
     "semantic_hash": "b33d000860642c6f4907a877e0387a21"
   },
   "package.json": {
-    "mtime": 1796744309.455693,
-    "ast_hash": "f00d0d763d5403a64df5fb9921bfe10f",
+    "mtime": 1796747672.668501,
+    "ast_hash": "65e486118d07e426cd97cd64505c369b",
     "semantic_hash": ""
   },
   "repos.json": {
@@ -90,9 +90,9 @@
     "semantic_hash": ""
   },
   "src/components/sections/Skills.tsx": {
-    "mtime": 1787076397.6388319,
-    "ast_hash": "3fce2a4f6328a25286322c30657a2202",
-    "semantic_hash": "3fce2a4f6328a25286322c30657a2202"
+    "mtime": 1796748587.732695,
+    "ast_hash": "4cafa0eac615e02193e50266e469b521",
+    "semantic_hash": ""
   },
   "src/components/sections/index.ts": {
     "mtime": 1789637065.8630245,
@@ -1005,8 +1005,33 @@
     "semantic_hash": ""
   },
   "scripts/screenshot-sections.mjs": {
-    "mtime": 1796741717.9593096,
-    "ast_hash": "fa36980bbc3fd8d0d4b2b625b4af0554",
+    "mtime": 1796748639.194489,
+    "ast_hash": "4d68d5421b5b53f8e2b03789e90f09c3",
+    "semantic_hash": ""
+  },
+  "src/assets/skills/java.svg": {
+    "mtime": 1796747473.411137,
+    "ast_hash": "459bbae2e96a2410c5b429eb941a4c11",
+    "semantic_hash": ""
+  },
+  "src/assets/skills/matplotlib.svg": {
+    "mtime": 1796747474.0420227,
+    "ast_hash": "3508d3fddec30936f66fb54bec65148e",
+    "semantic_hash": ""
+  },
+  "src/assets/skills/openai.svg": {
+    "mtime": 1796747475.2474852,
+    "ast_hash": "67826939b37d9873afb39fba9714d3f3",
+    "semantic_hash": ""
+  },
+  "src/assets/skills/playwright.svg": {
+    "mtime": 1796747475.0225778,
+    "ast_hash": "8761126600ebff47b256ae3bbddf0998",
+    "semantic_hash": ""
+  },
+  "src/assets/skills/seaborn.svg": {
+    "mtime": 1796747474.437946,
+    "ast_hash": "7731bd49fe9f3ba82fbf97d5060516cd",
     "semantic_hash": ""
   }
 }

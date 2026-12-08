@@ -1,16 +1,16 @@
 # Graph Report - salmankalam.github.io  (2026-12-08)
 
 ## Corpus Check
-- 52 files · ~3,911,042 words
+- 52 files · ~3,914,274 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 441 nodes · 580 edges · 25 communities (21 shown, 4 thin omitted)
+- 447 nodes · 585 edges · 25 communities (21 shown, 4 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `e60ccc53`
+- Built from commit: `32ab7bd1`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -76,8 +76,8 @@ Cohesion: 0.11
 Nodes (22): Contact(), Status, Hero(), roles, AnimatedTextCycle(), AnimatedTextCycleProps, DiaTextProps, DiaTextReveal() (+14 more)
 
 ### Community 2 - "sections/index.ts"
-Cohesion: 0.10
-Nodes (16): App(), About(), languages, Certificates(), Education(), Footer(), links, Nav() (+8 more)
+Cohesion: 0.09
+Nodes (18): App(), About(), languages, Certificates(), Education(), Footer(), links, Nav() (+10 more)
 
 ### Community 3 - "compilerOptions"
 Cohesion: 0.08
@@ -88,8 +88,8 @@ Cohesion: 0.13
 Nodes (17): blogRepos, Blogs(), categories, categorize(), Category, others, pinned, ProjectCard() (+9 more)
 
 ### Community 5 - "dependencies"
-Cohesion: 0.08
-Nodes (25): class-variance-authority, clsx, @emailjs/browser, motion, dependencies, class-variance-authority, clsx, @emailjs/browser (+17 more)
+Cohesion: 0.11
+Nodes (19): class-variance-authority, clsx, @emailjs/browser, lucide-react, motion, dependencies, class-variance-authority, clsx (+11 more)
 
 ### Community 6 - "capture-screenshots.js"
 Cohesion: 0.16
@@ -100,8 +100,8 @@ Cohesion: 0.11
 Nodes (18): GITHUB_PERSONAL_ACCESS_TOKEN, command, environment, type, mcp, github, plugin, $schema (+10 more)
 
 ### Community 8 - "devDependencies"
-Cohesion: 0.11
-Nodes (19): devDependencies, playwright, pngjs, tailwindcss, @tailwindcss/vite, @types/react, @types/react-dom, typescript (+11 more)
+Cohesion: 0.07
+Nodes (29): devDependencies, playwright, pngjs, tailwindcss, @tailwindcss/vite, @types/react, @types/react-dom, typescript (+21 more)
 
 ### Community 13 - "Running Custom Playwright Code"
 Cohesion: 0.07
@@ -140,7 +140,7 @@ Cohesion: 0.22
 Nodes (8): 1. Use Descriptive Filenames, 2. Record entire hero scripts., Basic Recording, Best Practices, Limitations, Overlay API Summary, Tracing vs Video, Video Recording
 
 ## Knowledge Gaps
-- **235 isolated node(s):** `$schema`, `.opencode/plugins/graphify.js`, `type`, `docker`, `run` (+230 more)
+- **237 isolated node(s):** `$schema`, `.opencode/plugins/graphify.js`, `type`, `docker`, `run` (+232 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **4 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -148,16 +148,16 @@ Nodes (8): 1. Use Descriptive Filenames, 2. Record entire hero scripts., Basic R
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Browser Automation with playwright-cli` connect `Browser Automation with playwright-cli` to `Running Custom Playwright Code`?**
-  _High betweenness centrality (0.035) - this node is a cross-community bridge._
+  _High betweenness centrality (0.034) - this node is a cross-community bridge._
 - **Why does `Test generation (plan → generate → heal)` connect `3. Heal` to `Running Custom Playwright Code`?**
-  _High betweenness centrality (0.033) - this node is a cross-community bridge._
+  _High betweenness centrality (0.032) - this node is a cross-community bridge._
 - **What connects `$schema`, `.opencode/plugins/graphify.js`, `type` to the rest of the system?**
-  _235 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _237 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `sync_repos.py` be split into smaller, more focused modules?**
   _Cohesion score 0.12941176470588237 - nodes in this community are weakly interconnected._
 - **Should `Certificates.tsx` be split into smaller, more focused modules?**
   _Cohesion score 0.1111111111111111 - nodes in this community are weakly interconnected._
 - **Should `sections/index.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.1010752688172043 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.0946969696969697 - nodes in this community are weakly interconnected._
 - **Should `compilerOptions` be split into smaller, more focused modules?**
   _Cohesion score 0.07692307692307693 - nodes in this community are weakly interconnected._
