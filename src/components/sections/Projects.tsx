@@ -2,7 +2,7 @@
 
 import { motion, useInView } from "motion/react";
 import { useRef, useState } from "react";
-import { repos } from "../../data/repos";
+import { repos, getScreenshots } from "../../data/repos";
 import { TiltCard } from "../ui/tilt-card";
 import { GlowingEffect } from "../ui/glowing-effect";
 import { ProjectPreview } from "../ui/project-preview";
@@ -48,7 +48,7 @@ function ProjectCard({
 }) {
   const ref = useRef<HTMLDivElement>(null);
   const inView = useInView(ref, { once: true, margin: "-80px" });
-  const heroImg = repo.screenshots?.find((s) => s.type === "hero")?.file;
+  const heroImg = getScreenshots(repo).find((s) => s.type === "hero")?.file;
 
   return (
     <motion.div
@@ -69,6 +69,9 @@ function ProjectCard({
               <img
                 src={heroImg ? `${import.meta.env.BASE_URL}${heroImg}` : undefined}
                 alt=""
+                onError={(e) => {
+                  e.currentTarget.style.display = "none";
+                }}
                 className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
             ) : (

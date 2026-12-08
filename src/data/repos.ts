@@ -2,7 +2,7 @@ import reposData from "../../repos.json";
 
 export interface Screenshot {
   file: string;
-  type: "hero" | "full" | "mobile" | "section";
+  type: "hero" | "content" | "full" | "mobile" | "section" | "route";
   label: string;
 }
 
@@ -43,3 +43,14 @@ interface ReposFile {
 }
 
 export const repos: Repo[] = (reposData as ReposFile).repos;
+
+export function getScreenshots(repo: Repo): Screenshot[] {
+  if (repo.screenshots && repo.screenshots.length > 0) return repo.screenshots;
+  return [
+    {
+      file: `projects/${repo.name}/hero.png`,
+      type: "hero",
+      label: "Hero View",
+    },
+  ];
+}

@@ -1,12 +1,42 @@
 "use client";
 
 import { motion, AnimatePresence } from "motion/react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { getScreenshots } from "../../data/repos";
 import type { Repo } from "../../data/repos";
 
 interface ProjectPreviewProps {
   repo: Repo | null;
   onClose: () => void;
+}
+
+function SafeImage({
+  src,
+  alt,
+  className,
+}: {
+  src: string;
+  alt: string;
+  className: string;
+}) {
+  const [failed, setFailed] = useState(false);
+
+  if (failed) {
+    return (
+      <div className="flex h-full w-full items-center justify-center text-base text-white/40">
+        No screenshots available
+      </div>
+    );
+  }
+
+  return (
+    <img
+      src={src}
+      alt={alt}
+      className={className}
+      onError={() => setFailed(true)}
+    />
+  );
 }
 
 function TagGroup({ label, tags }: { label: string; tags: string[] }) {
@@ -33,9 +63,13 @@ function TagGroup({ label, tags }: { label: string; tags: string[] }) {
 export function ProjectPreview({ repo, onClose }: ProjectPreviewProps) {
   const [activeImage, setActiveImage] = useState(0);
 
+  useEffect(() => {
+    setActiveImage(0);
+  }, [repo?.name]);
+
   if (!repo) return null;
 
-  const imgs = repo.screenshots || [];
+  const imgs = getScreenshots(repo);
 
   return (
     <AnimatePresence>
@@ -114,8 +148,9 @@ export function ProjectPreview({ repo, onClose }: ProjectPreviewProps) {
           <div className="flex flex-1 flex-col overflow-hidden md:flex-row">
             <div className="relative flex-1 overflow-auto bg-[#0a0a0a] p-4">
               {imgs.length > 0 ? (
-                <img
-                  src={imgs[activeImage]?.file ? `${import.meta.env.BASE_URL}${imgs[activeImage].file}` : undefined}
+                <SafeImage
+                  key={`${repo.name}-${activeImage}`}
+                  src={imgs[activeImage]?.file ? `${import.meta.env.BASE_URL}${imgs[activeImage].file}` : ""}
                   alt={imgs[activeImage]?.label || repo.name}
                   className="h-full w-full rounded-lg object-contain"
                 />

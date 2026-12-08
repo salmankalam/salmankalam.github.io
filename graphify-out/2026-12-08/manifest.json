@@ -15,8 +15,8 @@
     "semantic_hash": ""
   },
   "repos.json": {
-    "mtime": 1796732479.2778702,
-    "ast_hash": "b6f6db068c4e179b9d72385b3dbdb1a6",
+    "mtime": 1796741635.8433595,
+    "ast_hash": "91f9e49c1a7b940b987efbd8ab3cd13a",
     "semantic_hash": ""
   },
   "scripts/capture-screenshots.js": {
@@ -30,8 +30,8 @@
     "semantic_hash": "b392ae2dd8811b0762cd36ff381e9e55"
   },
   "scripts/sync_repos.py": {
-    "mtime": 1791636342.140574,
-    "ast_hash": "d5a73cbab366a5d726b2be1fe10ad14b",
+    "mtime": 1796741674.059547,
+    "ast_hash": "98eee41bc231cc3b76737c23f58fecde",
     "semantic_hash": ""
   },
   "skills-lock.json": {
@@ -45,8 +45,8 @@
     "semantic_hash": ""
   },
   "src/components/sections/About.tsx": {
-    "mtime": 1796735323.0764015,
-    "ast_hash": "05c0a14a05e5914ae0c387b0673fc137",
+    "mtime": 1796738359.100204,
+    "ast_hash": "77e75278e0d3d88d163d7a7770d3196b",
     "semantic_hash": ""
   },
   "src/components/sections/Certificates.tsx": {
@@ -80,8 +80,8 @@
     "semantic_hash": ""
   },
   "src/components/sections/Projects.tsx": {
-    "mtime": 1789636972.7873213,
-    "ast_hash": "491c7d331ad3087509d83011ceebf171",
+    "mtime": 1796741674.0630825,
+    "ast_hash": "a56ef678347888f8ecd9ef62bfe2dd5d",
     "semantic_hash": ""
   },
   "src/components/sections/Resume.tsx": {
@@ -150,8 +150,8 @@
     "semantic_hash": "38343609ee0633dc3d90ae1cd8a0b915"
   },
   "src/data/repos.ts": {
-    "mtime": 1789636867.8075316,
-    "ast_hash": "709037504c3d2342cae8120c70f231c1",
+    "mtime": 1796741674.0437658,
+    "ast_hash": "33f7c70ee07d356fe37d4812a051b5e0",
     "semantic_hash": ""
   },
   "src/lib/utils.ts": {
@@ -270,8 +270,8 @@
     "semantic_hash": ""
   },
   "cv.txt": {
-    "mtime": 1787076398.4020326,
-    "ast_hash": "b1db5db6fd902a70f8a2cb4ced14355a",
+    "mtime": 1796736665.6235814,
+    "ast_hash": "30c87ef072281e618a1901dc56ddc13d",
     "semantic_hash": ""
   },
   "docs/setup.html": {
@@ -874,19 +874,14 @@
     "ast_hash": "cde479b306efc292ab1ee8636134c5b8",
     "semantic_hash": ""
   },
-  "public/projects/sk-video-generator/hero.png": {
-    "mtime": 1796732479.1628032,
-    "ast_hash": "58c19e65adc43e96c57b39ea8ba3383a",
-    "semantic_hash": ""
-  },
   "public/projects/skai/content.png": {
-    "mtime": 1791636180.4003012,
-    "ast_hash": "1eed2e6405b0b19c1fc8ca6f9b48d8f2",
+    "mtime": 1796739188.9539838,
+    "ast_hash": "7fd8bb7167f1a5e2c9fcfdc4226b2a96",
     "semantic_hash": ""
   },
   "public/projects/skai/hero.png": {
-    "mtime": 1791636180.404114,
-    "ast_hash": "1eed2e6405b0b19c1fc8ca6f9b48d8f2",
+    "mtime": 1796739077.2994776,
+    "ast_hash": "83a92568d28dafe01d97bd18e4ad3c58",
     "semantic_hash": ""
   },
   "public/projects/skwatches/content.png": {
@@ -1007,6 +1002,11 @@
   "public/resume/resume.jpg": {
     "mtime": 1796733417.0544574,
     "ast_hash": "1504bf0bc6143204a5360f0612a581d3",
+    "semantic_hash": ""
+  },
+  "scripts/screenshot-sections.mjs": {
+    "mtime": 1796741717.9593096,
+    "ast_hash": "fa36980bbc3fd8d0d4b2b625b4af0554",
     "semantic_hash": ""
   }
 }

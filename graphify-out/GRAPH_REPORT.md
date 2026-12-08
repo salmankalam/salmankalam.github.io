@@ -1,16 +1,16 @@
 # Graph Report - salmankalam.github.io  (2026-12-08)
 
 ## Corpus Check
-- 52 files · ~3,910,891 words
+- 52 files · ~3,911,042 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 437 nodes · 572 edges · 25 communities (21 shown, 4 thin omitted)
+- 441 nodes · 580 edges · 25 communities (21 shown, 4 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `6be66418`
+- Built from commit: `e60ccc53`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -51,6 +51,8 @@
 10. `captureRepo()` - 9 edges
 
 ## Surprising Connections (you probably didn't know these)
+- `ProjectCard()` --calls--> `getScreenshots()`  [EXTRACTED]
+  src/components/sections/Projects.tsx → src/data/repos.ts
 - `ProjectPreviewProps` --references--> `Repo`  [EXTRACTED]
   src/components/ui/project-preview.tsx → src/data/repos.ts
 - `AnimatedTextCycle()` --calls--> `cn()`  [EXTRACTED]
@@ -59,8 +61,6 @@
   src/components/ui/dia-text.tsx → src/lib/utils.ts
 - `GlowingEffect()` --calls--> `cn()`  [EXTRACTED]
   src/components/ui/glowing-effect.tsx → src/lib/utils.ts
-- `GradientButton()` --calls--> `cn()`  [EXTRACTED]
-  src/components/ui/gradient-button.tsx → src/lib/utils.ts
 
 ## Import Cycles
 - None detected.
@@ -72,24 +72,24 @@ Cohesion: 0.13
 Nodes (34): check_pages(), create_deploy_workflow(), create_or_update_file(), detect_pages_source(), disable_pages(), enable_pages(), enable_pages_workflow(), enforce_external_hosting() (+26 more)
 
 ### Community 1 - "Certificates.tsx"
-Cohesion: 0.12
-Nodes (20): Status, roles, AnimatedTextCycle(), AnimatedTextCycleProps, DiaTextProps, DiaTextReveal(), GlowingEffect(), GlowingEffectProps (+12 more)
+Cohesion: 0.11
+Nodes (22): Contact(), Status, Hero(), roles, AnimatedTextCycle(), AnimatedTextCycleProps, DiaTextProps, DiaTextReveal() (+14 more)
 
 ### Community 2 - "sections/index.ts"
-Cohesion: 0.12
-Nodes (15): App(), About(), languages, Blogs(), Certificates(), Contact(), Education(), Footer() (+7 more)
+Cohesion: 0.10
+Nodes (16): App(), About(), languages, Certificates(), Education(), Footer(), links, Nav() (+8 more)
 
 ### Community 3 - "compilerOptions"
 Cohesion: 0.08
 Nodes (25): DOM, DOM.Iterable, ES2023, src, vite/client, compilerOptions, allowImportingTsExtensions, allowSyntheticDefaultImports (+17 more)
 
 ### Community 4 - "Projects.tsx"
-Cohesion: 0.10
-Nodes (18): blogRepos, categories, categorize(), Category, others, pinned, Projects(), validRepos (+10 more)
+Cohesion: 0.13
+Nodes (17): blogRepos, Blogs(), categories, categorize(), Category, others, pinned, ProjectCard() (+9 more)
 
 ### Community 5 - "dependencies"
 Cohesion: 0.08
-Nodes (23): class-variance-authority, clsx, @emailjs/browser, motion, dependencies, class-variance-authority, clsx, @emailjs/browser (+15 more)
+Nodes (25): class-variance-authority, clsx, @emailjs/browser, motion, dependencies, class-variance-authority, clsx, @emailjs/browser (+17 more)
 
 ### Community 6 - "capture-screenshots.js"
 Cohesion: 0.16
@@ -140,7 +140,7 @@ Cohesion: 0.22
 Nodes (8): 1. Use Descriptive Filenames, 2. Record entire hero scripts., Basic Recording, Best Practices, Limitations, Overlay API Summary, Tracing vs Video, Video Recording
 
 ## Knowledge Gaps
-- **233 isolated node(s):** `$schema`, `.opencode/plugins/graphify.js`, `type`, `docker`, `run` (+228 more)
+- **235 isolated node(s):** `$schema`, `.opencode/plugins/graphify.js`, `type`, `docker`, `run` (+230 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **4 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -150,14 +150,14 @@ _Questions this graph is uniquely positioned to answer:_
 - **Why does `Browser Automation with playwright-cli` connect `Browser Automation with playwright-cli` to `Running Custom Playwright Code`?**
   _High betweenness centrality (0.035) - this node is a cross-community bridge._
 - **Why does `Test generation (plan → generate → heal)` connect `3. Heal` to `Running Custom Playwright Code`?**
-  _High betweenness centrality (0.034) - this node is a cross-community bridge._
+  _High betweenness centrality (0.033) - this node is a cross-community bridge._
 - **What connects `$schema`, `.opencode/plugins/graphify.js`, `type` to the rest of the system?**
-  _233 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _235 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `sync_repos.py` be split into smaller, more focused modules?**
   _Cohesion score 0.12941176470588237 - nodes in this community are weakly interconnected._
 - **Should `Certificates.tsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.12100840336134454 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.1111111111111111 - nodes in this community are weakly interconnected._
 - **Should `sections/index.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.12169312169312169 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.1010752688172043 - nodes in this community are weakly interconnected._
 - **Should `compilerOptions` be split into smaller, more focused modules?**
   _Cohesion score 0.07692307692307693 - nodes in this community are weakly interconnected._

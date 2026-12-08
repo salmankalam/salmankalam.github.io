@@ -552,6 +552,7 @@ function scanLocalImages(repo) {
 }
 
 async function main() {
+  const scanOnly = process.argv.includes("--scan-only");
   const repos = reposJson.repos;
 
   console.log(`Processing screenshots for ${repos.length} repos…\n`);
@@ -578,6 +579,9 @@ async function main() {
       await new Promise((r) => setTimeout(r, 300));
       continue;
     }
+
+    // --scan-only: only sync images already in public/projects/, never capture.
+    if (scanOnly) continue;
 
     if (localBlank) {
       console.log(
