@@ -37,7 +37,7 @@ export function About() {
       className="relative bg-[#0a0a0a] px-6 py-32"
     >
       <div className="mx-auto max-w-6xl">
-        <div className="grid gap-16 lg:grid-cols-[1.2fr_1fr]">
+        <div className="grid gap-16 lg:grid-cols-[1.2fr_1fr] lg:gap-24">
           <div>
             <RevealText>
               <span className="text-[0.7rem] uppercase tracking-[0.25em] text-white/50">
@@ -100,9 +100,9 @@ export function About() {
             </RevealText>
           </div>
 
-          <div className="relative flex items-center">
+          <div className="relative flex items-center justify-center">
             <RevealText delay={0.35}>
-              <div className="w-full">
+              <div className="w-full max-w-[26rem]">
                 <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#111]">
                   <img
                     src="pic.png"

@@ -17,6 +17,8 @@ export interface Repo {
   pages_enabled: boolean;
   frontend: boolean;
   isBlog?: boolean;
+  hidden?: boolean;
+  private?: boolean;
   hostedByTheUser?: boolean;
   hostedByTheUserLink?: string | null;
   tags: {

@@ -23,9 +23,6 @@
           "JavaScript"
         ],
         "domain": [
-          "backend",
-          "data analysis",
-          "database",
           "frontend"
         ],
         "tools": [
@@ -57,50 +54,6 @@
         }
       ],
       "page_title": "vidSKify-remotion-video-generator",
-      "screenshot_error": null
-    },
-    {
-      "name": "sk-video-generator",
-      "full_name": "salmankalam/sk-video-generator",
-      "description": "Sk Video Generator",
-      "short_summary": "A project repository",
-      "long_summary": "A project repository",
-      "repo_url": "https://github.com/salmankalam/sk-video-generator",
-      "pages_url": null,
-      "pages_enabled": false,
-      "frontend": false,
-      "isBlog": false,
-      "hostedByTheUser": false,
-      "hostedByTheUserLink": null,
-      "pinned": false,
-      "tags": {
-        "languages": [
-          "Unknown"
-        ],
-        "domain": [
-          "general"
-        ],
-        "tools": [],
-        "type": [
-          "project"
-        ]
-      },
-      "topics": [],
-      "language": null,
-      "languages": {},
-      "created_at": "2026-10-30T11:53:40Z",
-      "updated_at": "2026-10-30T11:53:42Z",
-      "pushed_at": "2026-10-30T11:53:41Z",
-      "size": 0,
-      "ai_enriched": false,
-      "screenshots": [
-        {
-          "file": "projects/sk-video-generator/hero.png",
-          "type": "hero",
-          "label": "Hero View"
-        }
-      ],
-      "page_title": "sk-video-generator",
       "screenshot_error": null
     },
     {
@@ -160,7 +113,8 @@
         }
       ],
       "page_title": "Site not found · GitHub Pages",
-      "screenshot_error": null
+      "screenshot_error": null,
+      "hidden": true
     },
     {
       "name": "pixel-perfect-pixels",
@@ -217,7 +171,8 @@
         }
       ],
       "page_title": "Site not found · GitHub Pages",
-      "screenshot_error": null
+      "screenshot_error": null,
+      "hidden": true
     },
     {
       "name": "skai",
@@ -314,7 +269,8 @@
         }
       ],
       "page_title": "designslices",
-      "screenshot_error": null
+      "screenshot_error": null,
+      "hidden": true
     },
     {
       "name": "seo-guide",
@@ -881,7 +837,7 @@
           "Python"
         ],
         "domain": [
-          "frontend"
+          "backend"
         ],
         "tools": [],
         "type": [
@@ -1667,7 +1623,8 @@
       "page_title": "chatbot",
       "pinned": false,
       "screenshot_error": null,
-      "isBlog": false
+      "isBlog": false,
+      "hidden": true
     },
     {
       "name": "nextjs-dashboard",
@@ -1738,7 +1695,8 @@
       ],
       "page_title": "Next.js App Router Course - Starter | nextjs-dashboard",
       "screenshot_error": null,
-      "isBlog": false
+      "isBlog": false,
+      "hidden": true
     },
     {
       "name": "myblog",
@@ -1796,7 +1754,8 @@
       "screenshot_error": null,
       "hostedByTheUser": false,
       "hostedByTheUserLink": null,
-      "isBlog": false
+      "isBlog": false,
+      "hidden": true
     },
     {
       "name": "travelandtour",
@@ -1987,7 +1946,8 @@
       ],
       "page_title": "Rental Car",
       "screenshot_error": null,
-      "isBlog": false
+      "isBlog": false,
+      "hidden": true
     },
     {
       "name": "Web-Notes",
@@ -2039,28 +1999,30 @@
         }
       ],
       "screenshot_error": null,
-      "isBlog": false
+      "isBlog": false,
+      "hidden": true
     },
     {
       "name": "Notes",
       "full_name": "salmankalam/Notes",
-      "description": "Notes",
-      "short_summary": "A notes application with backend capabilities",
-      "long_summary": "A notes application that provides note management functionality. Built with a Python backend for data persistence and retrieval.",
+      "description": "A fully working note taking Android application with search capability and SQLite DB for local data storage with grid and list view. Built using Java and XML for UI.",
+      "short_summary": "A fully working note taking Android application with search capability and SQLite DB for local data storage with grid and list view. Built using Java and XML for UI.",
+      "long_summary": "A fully working note taking Android application with search capability and SQLite DB for local data storage with grid and list view. Built using Java and XML for UI.",
       "repo_url": "https://github.com/salmankalam/Notes",
       "pages_url": null,
       "pages_enabled": false,
       "frontend": false,
       "tags": {
         "languages": [
-          "Python"
+          "Java",
+          "XML"
         ],
         "domain": [
           "backend",
           "productivity"
         ],
         "tools": [
-          "Python"
+          "sqlite"
         ],
         "type": [
           "project",

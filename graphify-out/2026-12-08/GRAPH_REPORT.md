@@ -1,43 +1,56 @@
-# Graph Report - .  (2026-09-03)
+# Graph Report - salmankalam.github.io  (2026-12-08)
 
 ## Corpus Check
-- cluster-only mode — file stats not available
+- 51 files · ~3,925,557 words
+- Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 228 nodes · 349 edges · 13 communities (12 shown, 1 thin omitted)
+- 435 nodes · 571 edges · 23 communities (20 shown, 3 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `1ffea7e4`
+- Built from commit: `ae070892`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - sync_repos.py
-- cn
+- Certificates.tsx
 - sections/index.ts
 - compilerOptions
 - Projects.tsx
-- package.json
+- dependencies
 - capture-screenshots.js
 - command
 - devDependencies
 - graphify.js
+- Running Custom Playwright Code
+- Cookies
+- Browser Automation with playwright-cli
+- 3. Heal
+- Browser Session Management
+- Agent Skill: Principal UI/UX Architect & Motion Choreographer (Awwwards-Tier)
+- Tracing
+- Salman Kalam — Portfolio
+- AGENTS.md
+- RESUME.md
 
 ## God Nodes (most connected - your core abstractions)
-1. `main()` - 21 edges
+1. `main()` - 22 edges
 2. `compilerOptions` - 19 edges
-3. `get_headers()` - 15 edges
-4. `cn()` - 13 edges
-5. `command` - 10 edges
-6. `captureRepo()` - 9 edges
-7. `main()` - 6 edges
-8. `ensure_vite_base()` - 6 edges
-9. `isBlankFile()` - 5 edges
-10. `scanLocalImages()` - 5 edges
+3. `get_headers()` - 16 edges
+4. `Browser Automation with playwright-cli` - 15 edges
+5. `cn()` - 13 edges
+6. `Running Custom Playwright Code` - 13 edges
+7. `command` - 10 edges
+8. `Commands` - 10 edges
+9. `Browser Session Management` - 10 edges
+10. `captureRepo()` - 9 edges
 
 ## Surprising Connections (you probably didn't know these)
+- `ProjectPreviewProps` --references--> `Repo`  [EXTRACTED]
+  src/components/ui/project-preview.tsx → src/data/repos.ts
 - `AnimatedTextCycle()` --calls--> `cn()`  [EXTRACTED]
   src/components/ui/animated-text-cycle.tsx → src/lib/utils.ts
 - `DiaTextReveal()` --calls--> `cn()`  [EXTRACTED]
@@ -46,37 +59,35 @@
   src/components/ui/glowing-effect.tsx → src/lib/utils.ts
 - `GradientButton()` --calls--> `cn()`  [EXTRACTED]
   src/components/ui/gradient-button.tsx → src/lib/utils.ts
-- `ProjectPreviewProps` --references--> `Repo`  [EXTRACTED]
-  src/components/ui/project-preview.tsx → src/data/repos.ts
 
 ## Import Cycles
 - None detected.
 
-## Communities (13 total, 1 thin omitted)
+## Communities (23 total, 3 thin omitted)
 
 ### Community 0 - "sync_repos.py"
-Cohesion: 0.15
-Nodes (30): check_pages(), create_deploy_workflow(), create_or_update_file(), detect_pages_source(), enable_pages(), enable_pages_workflow(), ensure_vite_base(), fetch_all_repos() (+22 more)
+Cohesion: 0.13
+Nodes (34): check_pages(), create_deploy_workflow(), create_or_update_file(), detect_pages_source(), disable_pages(), enable_pages(), enable_pages_workflow(), enforce_external_hosting() (+26 more)
 
-### Community 1 - "cn"
-Cohesion: 0.15
-Nodes (16): roles, AnimatedTextCycle(), AnimatedTextCycleProps, DiaTextProps, DiaTextReveal(), GlowingEffect(), GlowingEffectProps, GradientButton() (+8 more)
+### Community 1 - "Certificates.tsx"
+Cohesion: 0.12
+Nodes (20): Status, roles, AnimatedTextCycle(), AnimatedTextCycleProps, DiaTextProps, DiaTextReveal(), GlowingEffect(), GlowingEffectProps (+12 more)
 
 ### Community 2 - "sections/index.ts"
-Cohesion: 0.13
-Nodes (14): App(), About(), languages, Certificates(), Contact(), Education(), Footer(), Hero() (+6 more)
+Cohesion: 0.12
+Nodes (15): App(), About(), languages, Blogs(), Certificates(), Contact(), Education(), Footer() (+7 more)
 
 ### Community 3 - "compilerOptions"
 Cohesion: 0.08
 Nodes (25): DOM, DOM.Iterable, ES2023, src, vite/client, compilerOptions, allowImportingTsExtensions, allowSyntheticDefaultImports (+17 more)
 
 ### Community 4 - "Projects.tsx"
-Cohesion: 0.11
-Nodes (17): categories, categorize(), Category, others, pinned, Projects(), validRepos, allDomain (+9 more)
+Cohesion: 0.10
+Nodes (18): blogRepos, categories, categorize(), Category, others, pinned, Projects(), validRepos (+10 more)
 
-### Community 5 - "package.json"
-Cohesion: 0.09
-Nodes (21): class-variance-authority, clsx, motion, dependencies, class-variance-authority, clsx, motion, react (+13 more)
+### Community 5 - "dependencies"
+Cohesion: 0.08
+Nodes (23): class-variance-authority, clsx, @emailjs/browser, motion, dependencies, class-variance-authority, clsx, @emailjs/browser (+15 more)
 
 ### Community 6 - "capture-screenshots.js"
 Cohesion: 0.16
@@ -90,25 +101,57 @@ Nodes (18): GITHUB_PERSONAL_ACCESS_TOKEN, command, environment, type, mcp, githu
 Cohesion: 0.11
 Nodes (19): devDependencies, playwright, pngjs, tailwindcss, @tailwindcss/vite, @types/react, @types/react-dom, typescript (+11 more)
 
+### Community 13 - "Running Custom Playwright Code"
+Cohesion: 0.05
+Nodes (33): Examples, Inspecting Element Attributes, Debugging Playwright Tests, Running Playwright Tests, Advanced Mocking with run-code, CLI Route Commands, Conditional Response Based on Request, Delayed Response (+25 more)
+
+### Community 14 - "Cookies"
+Cohesion: 0.06
+Nodes (35): Advanced: Multiple Cookies or Custom Options, Advanced: Multiple Operations, Authentication State Reuse, Clear All Cookies, Clear All localStorage, Clear sessionStorage, Common Patterns, Cookies (+27 more)
+
+### Community 15 - "Browser Automation with playwright-cli"
+Cohesion: 0.08
+Nodes (24): Browser Automation with playwright-cli, Browser Sessions, Commands, Core, DevTools, Example: Debugging with DevTools, Example: Form submission, Example: Interactive session (+16 more)
+
+### Community 16 - "3. Heal"
+Cohesion: 0.09
+Nodes (23): 0. How generation works, 1.1 Prerequisite: workspace, 1.2 Prerequisite: seed test, 1.3 Explore the app, 1.4 Write the spec file, 1. Planning, 2.1 Inputs, 2.2 Generate one scenario (+15 more)
+
+### Community 17 - "Browser Session Management"
+Cohesion: 0.10
+Nodes (20): 1. Name Browser Sessions Semantically, 2. Always Clean Up, 3. Delete Stale Browser Data, A/B Testing Sessions, Attach by channel name, Attach via browser extension, Attach via CDP endpoint, Attaching to a Running Browser (+12 more)
+
+### Community 18 - "Agent Skill: Principal UI/UX Architect & Motion Choreographer (Awwwards-Tier)"
+Cohesion: 0.11
+Nodes (17): 1. Meta Information & Core Directive, 2. THE "ABSOLUTE ZERO" DIRECTIVE (STRICT ANTI-PATTERNS), 3. THE CREATIVE VARIANCE ENGINE, 4. HAPTIC MICRO-AESTHETICS (COMPONENT MASTERY), 5. MOTION CHOREOGRAPHY (FLUID DYNAMICS), 6. PERFORMANCE GUARDRAILS, 7. EXECUTION PROTOCOL, 8. PRE-OUTPUT CHECKLIST (+9 more)
+
+### Community 19 - "Tracing"
+Cohesion: 0.12
+Nodes (16): 1. Start Tracing Before the Problem, 2. Clean Up Old Traces, Analyzing Performance, Basic Usage, Best Practices, Capturing Evidence, Debugging Failed Actions, Limitations (+8 more)
+
+### Community 20 - "Salman Kalam — Portfolio"
+Cohesion: 0.22
+Nodes (8): How to Run It, Salman Kalam — Portfolio, The Execution, The Impact, The Output, The Problem, The Solution, The Technology
+
 ## Knowledge Gaps
-- **83 isolated node(s):** `$schema`, `.opencode/plugins/graphify.js`, `type`, `docker`, `run` (+78 more)
+- **232 isolated node(s):** `$schema`, `.opencode/plugins/graphify.js`, `type`, `docker`, `run` (+227 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **1 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **3 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `devDependencies` connect `devDependencies` to `package.json`?**
-  _High betweenness centrality (0.021) - this node is a cross-community bridge._
+- **Why does `Browser Automation with playwright-cli` connect `Browser Automation with playwright-cli` to `Running Custom Playwright Code`?**
+  _High betweenness centrality (0.036) - this node is a cross-community bridge._
+- **Why does `Test generation (plan → generate → heal)` connect `3. Heal` to `Running Custom Playwright Code`?**
+  _High betweenness centrality (0.034) - this node is a cross-community bridge._
 - **What connects `$schema`, `.opencode/plugins/graphify.js`, `type` to the rest of the system?**
-  _83 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _232 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `sync_repos.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.14838709677419354 - nodes in this community are weakly interconnected._
-- **Should `cn` be split into smaller, more focused modules?**
-  _Cohesion score 0.14942528735632185 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.12941176470588237 - nodes in this community are weakly interconnected._
+- **Should `Certificates.tsx` be split into smaller, more focused modules?**
+  _Cohesion score 0.12100840336134454 - nodes in this community are weakly interconnected._
 - **Should `sections/index.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.12535612535612536 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.12169312169312169 - nodes in this community are weakly interconnected._
 - **Should `compilerOptions` be split into smaller, more focused modules?**
   _Cohesion score 0.07692307692307693 - nodes in this community are weakly interconnected._
-- **Should `Projects.tsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.10666666666666667 - nodes in this community are weakly interconnected._

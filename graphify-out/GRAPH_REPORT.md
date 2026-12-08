@@ -1,16 +1,16 @@
 # Graph Report - salmankalam.github.io  (2026-12-08)
 
 ## Corpus Check
-- 51 files · ~3,925,557 words
+- 52 files · ~3,910,891 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 435 nodes · 571 edges · 23 communities (20 shown, 3 thin omitted)
+- 437 nodes · 572 edges · 25 communities (21 shown, 4 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `ae070892`
+- Built from commit: `6be66418`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -35,6 +35,8 @@
 - Salman Kalam — Portfolio
 - AGENTS.md
 - RESUME.md
+- Video Recording
+- screenshot-sections.mjs
 
 ## God Nodes (most connected - your core abstractions)
 1. `main()` - 22 edges
@@ -63,7 +65,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (23 total, 3 thin omitted)
+## Communities (25 total, 4 thin omitted)
 
 ### Community 0 - "sync_repos.py"
 Cohesion: 0.13
@@ -102,8 +104,8 @@ Cohesion: 0.11
 Nodes (19): devDependencies, playwright, pngjs, tailwindcss, @tailwindcss/vite, @types/react, @types/react-dom, typescript (+11 more)
 
 ### Community 13 - "Running Custom Playwright Code"
-Cohesion: 0.05
-Nodes (33): Examples, Inspecting Element Attributes, Debugging Playwright Tests, Running Playwright Tests, Advanced Mocking with run-code, CLI Route Commands, Conditional Response Based on Request, Delayed Response (+25 more)
+Cohesion: 0.07
+Nodes (25): Examples, Inspecting Element Attributes, Debugging Playwright Tests, Running Playwright Tests, Advanced Mocking with run-code, CLI Route Commands, Conditional Response Based on Request, Delayed Response (+17 more)
 
 ### Community 14 - "Cookies"
 Cohesion: 0.06
@@ -133,20 +135,24 @@ Nodes (16): 1. Start Tracing Before the Problem, 2. Clean Up Old Traces, Analyzi
 Cohesion: 0.22
 Nodes (8): How to Run It, Salman Kalam — Portfolio, The Execution, The Impact, The Output, The Problem, The Solution, The Technology
 
+### Community 23 - "Video Recording"
+Cohesion: 0.22
+Nodes (8): 1. Use Descriptive Filenames, 2. Record entire hero scripts., Basic Recording, Best Practices, Limitations, Overlay API Summary, Tracing vs Video, Video Recording
+
 ## Knowledge Gaps
-- **232 isolated node(s):** `$schema`, `.opencode/plugins/graphify.js`, `type`, `docker`, `run` (+227 more)
+- **233 isolated node(s):** `$schema`, `.opencode/plugins/graphify.js`, `type`, `docker`, `run` (+228 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **3 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **4 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Browser Automation with playwright-cli` connect `Browser Automation with playwright-cli` to `Running Custom Playwright Code`?**
-  _High betweenness centrality (0.036) - this node is a cross-community bridge._
+  _High betweenness centrality (0.035) - this node is a cross-community bridge._
 - **Why does `Test generation (plan → generate → heal)` connect `3. Heal` to `Running Custom Playwright Code`?**
   _High betweenness centrality (0.034) - this node is a cross-community bridge._
 - **What connects `$schema`, `.opencode/plugins/graphify.js`, `type` to the rest of the system?**
-  _232 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _233 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `sync_repos.py` be split into smaller, more focused modules?**
   _Cohesion score 0.12941176470588237 - nodes in this community are weakly interconnected._
 - **Should `Certificates.tsx` be split into smaller, more focused modules?**

@@ -568,7 +568,11 @@ def main():
     repos = fetch_all_repos(token)
     print(f"   Found {len(repos)} repos total")
 
-    new_repos = [r for r in repos if r["full_name"] not in tracked_names]
+    new_repos = [
+        r
+        for r in repos
+        if r["full_name"] not in tracked_names and not r.get("private")
+    ]
     print(f"\n New repos: {len(new_repos)}")
 
     if not new_repos:
