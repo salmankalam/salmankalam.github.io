@@ -10,8 +10,8 @@
     "semantic_hash": "b33d000860642c6f4907a877e0387a21"
   },
   "package.json": {
-    "mtime": 1796747672.668501,
-    "ast_hash": "65e486118d07e426cd97cd64505c369b",
+    "mtime": 1796749175.0296776,
+    "ast_hash": "38087043f7e4e1d0952cec99c658e0eb",
     "semantic_hash": ""
   },
   "repos.json": {
@@ -40,58 +40,58 @@
     "semantic_hash": "9fcb76e64bdf294c820f8ea3291c6f09"
   },
   "src/App.tsx": {
-    "mtime": 1789637080.3651464,
-    "ast_hash": "aaccb1f0c132602eb7c48b7e67a12c36",
+    "mtime": 1796810226.0213292,
+    "ast_hash": "05bfbfa42f4f962902146aa96880a918",
     "semantic_hash": ""
   },
   "src/components/sections/About.tsx": {
-    "mtime": 1796738359.100204,
-    "ast_hash": "77e75278e0d3d88d163d7a7770d3196b",
+    "mtime": 1796810226.565037,
+    "ast_hash": "740d198931376da3c4eab417ad38e270",
     "semantic_hash": ""
   },
   "src/components/sections/Certificates.tsx": {
-    "mtime": 1789564889.5333927,
-    "ast_hash": "9dafe825d9f544b3bd77dcb40d73445d",
+    "mtime": 1796810256.4351737,
+    "ast_hash": "b9fc141b1aac4c99d6f2e4eaa3f0b22b",
     "semantic_hash": ""
   },
   "src/components/sections/Contact.tsx": {
-    "mtime": 1789577530.6401136,
-    "ast_hash": "ba1e5914529234b111ad79e9bc8e1eb2",
+    "mtime": 1796810256.4958265,
+    "ast_hash": "4944b1e032bf4bcf940687bee2010cf7",
     "semantic_hash": ""
   },
   "src/components/sections/Education.tsx": {
-    "mtime": 1787076397.9419947,
-    "ast_hash": "f8d0ba21d4469bbd95c7d3b113fa0fe5",
-    "semantic_hash": "f8d0ba21d4469bbd95c7d3b113fa0fe5"
+    "mtime": 1796810305.5769703,
+    "ast_hash": "f43a3cd6a9e6f3f09c64d11d1746cb6c",
+    "semantic_hash": ""
   },
   "src/components/sections/Footer.tsx": {
-    "mtime": 1787812771.2253041,
-    "ast_hash": "33b9ab5a856e739edd18d56aa5ca4479",
-    "semantic_hash": "33b9ab5a856e739edd18d56aa5ca4479"
+    "mtime": 1796810243.4768124,
+    "ast_hash": "9195d1e17dfe2c98ad660dc66e10a8ac",
+    "semantic_hash": ""
   },
   "src/components/sections/Hero.tsx": {
-    "mtime": 1796733774.8331926,
-    "ast_hash": "40ef712fc64b61b24bcdd813bade3c9a",
+    "mtime": 1796810226.2851992,
+    "ast_hash": "3f40be4e68d7bb69df41152cd9cf38b2",
     "semantic_hash": ""
   },
   "src/components/sections/Nav.tsx": {
-    "mtime": 1789637094.4729142,
-    "ast_hash": "49e99c8d3f8de599d21a3e161f647857",
+    "mtime": 1796810563.771957,
+    "ast_hash": "5bcdfa24b017c9c2150e3661eeecf475",
     "semantic_hash": ""
   },
   "src/components/sections/Projects.tsx": {
-    "mtime": 1796744199.5456564,
-    "ast_hash": "f9604aef10a3d6c89dd7afd2bdc7cd9a",
+    "mtime": 1796810256.5413065,
+    "ast_hash": "7656129973068cb42de470a10a987ba9",
     "semantic_hash": ""
   },
   "src/components/sections/Resume.tsx": {
-    "mtime": 1796735322.0807593,
-    "ast_hash": "7ca15ac3b331ffbcd65e0e7f64e7c2c2",
+    "mtime": 1796810256.5775933,
+    "ast_hash": "4e670c6aefc07879284c43f9be8ac196",
     "semantic_hash": ""
   },
   "src/components/sections/Skills.tsx": {
-    "mtime": 1796748587.732695,
-    "ast_hash": "4cafa0eac615e02193e50266e469b521",
+    "mtime": 1796810227.0780325,
+    "ast_hash": "389da2f4c6a2c4b2332d4cdc04925581",
     "semantic_hash": ""
   },
   "src/components/sections/index.ts": {
@@ -180,8 +180,8 @@
     "semantic_hash": "d3d7f853da942db43513288d99ebd61a"
   },
   "src/components/sections/Blogs.tsx": {
-    "mtime": 1789638920.5473337,
-    "ast_hash": "9c21930d3f47cd8a80d5c9f20feb1c6a",
+    "mtime": 1796810256.3755555,
+    "ast_hash": "62f12d6eff53185c2fc427372cc5f407",
     "semantic_hash": ""
   },
   ".agents/skills/high-end-visual-design/SKILL.md": {
@@ -1005,33 +1005,38 @@
     "semantic_hash": ""
   },
   "scripts/screenshot-sections.mjs": {
-    "mtime": 1796748639.194489,
-    "ast_hash": "4d68d5421b5b53f8e2b03789e90f09c3",
+    "mtime": 1796749175.0423534,
+    "ast_hash": "980c0324fdd97f531e5e3e01faeeaacf",
     "semantic_hash": ""
   },
   "src/assets/skills/java.svg": {
-    "mtime": 1796747473.411137,
+    "mtime": 1796749175.0488887,
     "ast_hash": "459bbae2e96a2410c5b429eb941a4c11",
     "semantic_hash": ""
   },
   "src/assets/skills/matplotlib.svg": {
-    "mtime": 1796747474.0420227,
-    "ast_hash": "3508d3fddec30936f66fb54bec65148e",
+    "mtime": 1796749175.0518866,
+    "ast_hash": "9dfd9c746c7469ea78f403fe597c0d27",
     "semantic_hash": ""
   },
   "src/assets/skills/openai.svg": {
-    "mtime": 1796747475.2474852,
+    "mtime": 1796749175.0548825,
     "ast_hash": "67826939b37d9873afb39fba9714d3f3",
     "semantic_hash": ""
   },
   "src/assets/skills/playwright.svg": {
-    "mtime": 1796747475.0225778,
+    "mtime": 1796749175.057402,
     "ast_hash": "8761126600ebff47b256ae3bbddf0998",
     "semantic_hash": ""
   },
   "src/assets/skills/seaborn.svg": {
-    "mtime": 1796747474.437946,
-    "ast_hash": "7731bd49fe9f3ba82fbf97d5060516cd",
+    "mtime": 1796749175.059402,
+    "ast_hash": "7bf23999120390a3ed73d0a779f6f8d8",
+    "semantic_hash": ""
+  },
+  "src/components/ui/glass-fold.tsx": {
+    "mtime": 1796810214.0175383,
+    "ast_hash": "a79ea0f33ecc4b6ce5aaa719290f6771",
     "semantic_hash": ""
   }
 }

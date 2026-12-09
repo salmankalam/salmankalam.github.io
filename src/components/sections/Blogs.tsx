@@ -96,7 +96,7 @@ export function Blogs() {
   if (blogRepos.length === 0) return null;
 
   return (
-    <section id="blogs" className="bg-[#0a0a0a] px-6 py-32">
+    <section id="blogs" className="px-6 py-32">
       <div className="mx-auto max-w-6xl">
         <motion.p
           initial={{ opacity: 0, y: 10 }}

@@ -186,7 +186,7 @@ export function Certificates() {
   const [selected, setSelected] = useState<Certificate | null>(null);
 
   return (
-    <section id="certificates" className="bg-[#0a0a0a] px-6 py-32">
+    <section id="certificates" className="px-6 py-32">
       <div className="mx-auto max-w-6xl">
         <SectionHeader label="Featured" title="Featured Certificates" />
 

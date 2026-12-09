@@ -15,7 +15,7 @@ const roles = [
 
 export function Hero() {
   return (
-    <section className="relative grid min-h-screen place-items-center overflow-hidden bg-[#0a0a0a] px-6">
+    <section className="relative grid min-h-screen place-items-center overflow-hidden px-6">
       <div
         className="pointer-events-none absolute inset-0 opacity-30"
         style={{

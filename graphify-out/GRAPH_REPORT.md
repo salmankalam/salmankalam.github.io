@@ -1,16 +1,16 @@
-# Graph Report - salmankalam.github.io  (2026-12-08)
+# Graph Report - salmankalam.github.io  (2026-12-09)
 
 ## Corpus Check
-- 52 files · ~3,914,274 words
+- 53 files · ~3,915,254 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 447 nodes · 585 edges · 25 communities (21 shown, 4 thin omitted)
+- 452 nodes · 593 edges · 24 communities (20 shown, 4 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `32ab7bd1`
+- Built from commit: `d1660c93`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -35,7 +35,6 @@
 - Salman Kalam — Portfolio
 - AGENTS.md
 - RESUME.md
-- Video Recording
 - screenshot-sections.mjs
 
 ## God Nodes (most connected - your core abstractions)
@@ -65,7 +64,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (25 total, 4 thin omitted)
+## Communities (24 total, 4 thin omitted)
 
 ### Community 0 - "sync_repos.py"
 Cohesion: 0.13
@@ -76,8 +75,8 @@ Cohesion: 0.11
 Nodes (22): Contact(), Status, Hero(), roles, AnimatedTextCycle(), AnimatedTextCycleProps, DiaTextProps, DiaTextReveal() (+14 more)
 
 ### Community 2 - "sections/index.ts"
-Cohesion: 0.09
-Nodes (18): App(), About(), languages, Certificates(), Education(), Footer(), links, Nav() (+10 more)
+Cohesion: 0.08
+Nodes (22): App(), About(), languages, Certificates(), Education(), Footer(), links, Nav() (+14 more)
 
 ### Community 3 - "compilerOptions"
 Cohesion: 0.08
@@ -104,8 +103,8 @@ Cohesion: 0.07
 Nodes (29): devDependencies, playwright, pngjs, tailwindcss, @tailwindcss/vite, @types/react, @types/react-dom, typescript (+21 more)
 
 ### Community 13 - "Running Custom Playwright Code"
-Cohesion: 0.07
-Nodes (25): Examples, Inspecting Element Attributes, Debugging Playwright Tests, Running Playwright Tests, Advanced Mocking with run-code, CLI Route Commands, Conditional Response Based on Request, Delayed Response (+17 more)
+Cohesion: 0.05
+Nodes (33): Examples, Inspecting Element Attributes, Debugging Playwright Tests, Running Playwright Tests, Advanced Mocking with run-code, CLI Route Commands, Conditional Response Based on Request, Delayed Response (+25 more)
 
 ### Community 14 - "Cookies"
 Cohesion: 0.06
@@ -135,12 +134,8 @@ Nodes (16): 1. Start Tracing Before the Problem, 2. Clean Up Old Traces, Analyzi
 Cohesion: 0.22
 Nodes (8): How to Run It, Salman Kalam — Portfolio, The Execution, The Impact, The Output, The Problem, The Solution, The Technology
 
-### Community 23 - "Video Recording"
-Cohesion: 0.22
-Nodes (8): 1. Use Descriptive Filenames, 2. Record entire hero scripts., Basic Recording, Best Practices, Limitations, Overlay API Summary, Tracing vs Video, Video Recording
-
 ## Knowledge Gaps
-- **237 isolated node(s):** `$schema`, `.opencode/plugins/graphify.js`, `type`, `docker`, `run` (+232 more)
+- **238 isolated node(s):** `$schema`, `.opencode/plugins/graphify.js`, `type`, `docker`, `run` (+233 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **4 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -148,16 +143,16 @@ Nodes (8): 1. Use Descriptive Filenames, 2. Record entire hero scripts., Basic R
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Browser Automation with playwright-cli` connect `Browser Automation with playwright-cli` to `Running Custom Playwright Code`?**
-  _High betweenness centrality (0.034) - this node is a cross-community bridge._
+  _High betweenness centrality (0.033) - this node is a cross-community bridge._
 - **Why does `Test generation (plan → generate → heal)` connect `3. Heal` to `Running Custom Playwright Code`?**
   _High betweenness centrality (0.032) - this node is a cross-community bridge._
 - **What connects `$schema`, `.opencode/plugins/graphify.js`, `type` to the rest of the system?**
-  _237 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _238 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `sync_repos.py` be split into smaller, more focused modules?**
   _Cohesion score 0.12941176470588237 - nodes in this community are weakly interconnected._
 - **Should `Certificates.tsx` be split into smaller, more focused modules?**
   _Cohesion score 0.1111111111111111 - nodes in this community are weakly interconnected._
 - **Should `sections/index.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.0946969696969697 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.08250355618776671 - nodes in this community are weakly interconnected._
 - **Should `compilerOptions` be split into smaller, more focused modules?**
   _Cohesion score 0.07692307692307693 - nodes in this community are weakly interconnected._

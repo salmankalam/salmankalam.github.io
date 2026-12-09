@@ -34,7 +34,7 @@ export function About() {
   return (
     <section
       id="about"
-      className="relative bg-[#0a0a0a] px-6 py-32"
+      className="relative px-6 py-32"
     >
       <div className="mx-auto max-w-6xl">
         <div className="grid gap-16 lg:grid-cols-[1.2fr_1fr] lg:gap-24">

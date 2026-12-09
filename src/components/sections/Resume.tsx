@@ -71,7 +71,7 @@ export function Resume() {
   const [preview, setPreview] = useState(false);
 
   return (
-    <section id="resume" className="bg-[#0a0a0a] px-6 py-32">
+    <section id="resume" className="px-6 py-32">
       <div className="mx-auto max-w-3xl">
         <motion.p
           ref={ref}

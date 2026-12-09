@@ -23,7 +23,7 @@ export function Nav() {
         transition={{ duration: 0.6, ease: [0.34, 1.56, 0.64, 1] }}
         className="sm:mix-blend-difference"
       >
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 bg-[#0a0a0a]/95 backdrop-blur-md">
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 bg-[#0a0a0a]/55 backdrop-blur-xl">
           <a href="#" className="flex items-baseline gap-2">
             <span className="text-sm tracking-[0.2em] uppercase text-white/90">
               SK
@@ -79,7 +79,7 @@ export function Nav() {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.3, ease: [0.25, 0.1, 0.25, 1] }}
-            className="sm:hidden overflow-hidden bg-[#0a0a0a]/95 backdrop-blur-md"
+            className="sm:hidden overflow-hidden bg-[#0a0a0a]/75 backdrop-blur-xl"
           >
             <div className="px-6 py-6 flex flex-col items-center gap-5">
               {links.map((link, i) => (
